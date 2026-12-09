@@ -1,18 +1,19 @@
 cff-version: 1.2.0
 message: "If you use this website or its source, please cite it using the metadata below."
 title: "Hassam Iqbal — Academic Portfolio"
-version: 1.0.0
-date-released: 2026-08-31
+version: 1.1.0
+date-released: 2026-12-09
 authors:
   - family-names: Iqbal
     given-names: Hassam
     orcid: "https://orcid.org/0000-0002-1438-9403"
 url: "https://hassamiqbal.github.io"
 repository-code: "https://github.com/hassamiqbal/hassamiqbal.github.io"
-abstract: "Academic portfolio documenting Hassam Iqbal's research in artificial intelligence, synthetic longitudinal health data, treatment-conditioned prognostic modelling, causal inference, personalised medicine, multiple sclerosis and assistive technology."
+abstract: "Professional and academic portfolio documenting Hassam Iqbal’s research across artificial intelligence, machine learning, data science, causal inference, biomedical engineering and intelligent systems."
 keywords:
   - artificial intelligence
-  - multiple sclerosis
+  - data science
+  - biomedical engineering
   - synthetic longitudinal data
   - prognostic modelling
   - treatment-conditioned prediction
