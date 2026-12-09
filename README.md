@@ -1,6 +1,6 @@
 # Hassam Iqbal — Academic Portfolio
 
-Official academic portfolio of **Hassam Iqbal**, a University of Melbourne PhD candidate, Data Manager at the Murdoch Children’s Research Institute and Research Assistant at The Florey Institute, working at the intersection of artificial intelligence, clinical data science and multiple sclerosis research.
+Professional and academic portfolio of **Hassam Iqbal**, an AI researcher, data scientist and biomedical engineer based in Melbourne, Australia. PhD candidate at the University of Melbourne, Data Manager at the Murdoch Children’s Research Institute and Research Assistant at The Florey Institute.
 
 ## Live website
 
@@ -10,31 +10,21 @@ The website presents research themes, publications, technical projects, academic
 
 ## About
 
-Hassam Iqbal is a doctoral researcher at the University of Melbourne and the Royal Melbourne Hospital. His research focuses on clinically grounded synthetic longitudinal data, causal inference, interpretable machine learning and personalised treatment-response modelling in multiple sclerosis.
+My work brings together applied machine learning, data engineering, biomedical signals and clinical research. My doctoral research at the University of Melbourne and Royal Melbourne Hospital uses multiple sclerosis as a clinical application of broader methods in synthetic longitudinal data, predictive modelling and causal inference.
 
-His background spans electrical engineering, biomedical signals, assistive technology, longitudinal cohort data management and applied artificial intelligence. He is based in Melbourne, Victoria, Australia.
+## Research and technical interests
 
-## Research focus
+- Artificial intelligence, machine learning and generative modelling
+- Data science, longitudinal data engineering and cohort governance
+- Causal inference, prognostic modelling and interpretable AI
+- Biomedical signal processing, human–computer interaction and assistive technology
 
-- Artificial intelligence for healthcare
-- Multiple sclerosis and neuroimmunology
-- Synthetic longitudinal health data
-- Multi-horizon prognostic modelling
-- Treatment-conditioned prediction and personalised treatment response
-- Causal inference
-- Interpretable and responsible machine learning
-- Clinical data quality, governance and cohort management
-- Biomedical signals, human–computer interaction and assistive technology
+## Selected projects
 
-## Current doctoral projects
-
-### MS-Moirai / SIMS
-
-A clinically grounded generative framework for producing and validating synthetic longitudinal multiple sclerosis cohorts. The public [MS-Moirai project site](https://hassamiqbal.github.io/ms-moirai/) explains the research programme without exposing governed patient data.
-
-### Crystal Ball 2.0
-
-An active private analysis using the contemporary 2025 MSBase cohort to model relapse, confirmed disability worsening (CDW), confirmed disability improvement (CDI), and progression independent of relapse activity (PIRA) across nine DMT groups and 12-, 24- and 48-month horizons. The final V15 analysis is in preparation. The repository and detailed research portal remain private until manuscript and governance approval.
+- [Advanced Research Chatbot](https://github.com/hassamiqbal/advanced-research-chatbot): Python-based research software for source tracing and evidence synthesis.
+- [IntelliChair](https://github.com/hassamiqbal/MC-SVM-based-Hand-Gesture-Recognition-for-Powered-Wheelchair): real-time physiological signal processing and gesture recognition for assistive technology.
+- [MS-MOIRAI / SIMS](https://hassamiqbal.github.io/ms-moirai/): generative modelling and validation of longitudinal synthetic clinical data.
+- Personalised outcome prediction: multi-horizon, treatment-conditioned prognostic modelling and interpretable AI. Governed data and private analysis are not published here.
 
 ## Research outputs featured on the website
 
@@ -54,13 +44,7 @@ An active private analysis using the contemporary 2025 MSBase cohort to model re
 
 ## Scholarly profile
 
-Google Scholar snapshot supplied on 31 August 2026:
-
-- Citations: **61**
-- h-index: **4**
-- i10-index: **3**
-
-Metrics change over time; view the current figures on [Google Scholar](https://scholar.google.com/citations?user=InTnUEIAAAAJ&hl=en).
+View the [Google Scholar profile](https://scholar.google.com/citations?user=InTnUEIAAAAJ&hl=en) for the current publication record and citation metrics.
 
 ## Professional profiles
 
@@ -74,7 +58,7 @@ Metrics change over time; view the current figures on [Google Scholar](https://s
 
 ## Technical and deployment notes
 
-- Static HTML and CSS, hosted with GitHub Pages
+- Responsive static HTML and a standalone stylesheet, hosted with GitHub Pages
 - Web-optimised portrait for fast mobile loading
 - Production site is deployed from the main branch
 - No API keys, analytics trackers or patient-level data
@@ -87,7 +71,7 @@ Metrics change over time; view the current figures on [Google Scholar](https://s
 | Path | Purpose |
 | --- | --- |
 | index.html | Portfolio content, metadata and semantic markup |
-| assets/ | Compiled production styles and web-optimised portrait |
+| assets/ | Portfolio stylesheet, existing project styles and web-optimised portrait |
 | favicon.svg | Website icon |
 | robots.txt | Search-crawler policy |
 | sitemap.xml | Search-engine sitemap |
@@ -103,7 +87,7 @@ This website is an academic portfolio, not a clinical decision system. Research 
 
 Use the repository's CITATION.cff file or GitHub's **Cite this repository** feature. A suggested citation is:
 
-> Iqbal, H. (2026). *Hassam Iqbal — Academic Portfolio* (Version 1.0.0). https://hassamiqbal.github.io
+> Iqbal, H. (2026). *Hassam Iqbal — Academic Portfolio* (Version 1.1.0). https://hassamiqbal.github.io
 
 ## Copyright
 
