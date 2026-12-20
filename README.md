@@ -28,23 +28,27 @@ His background spans electrical engineering, biomedical signals, assistive techn
 
 ## Current doctoral projects
 
-### MS-Moirai / SIMS
+### MS-MOIRAI
 
-A clinically grounded generative framework for producing and validating synthetic longitudinal multiple sclerosis cohorts. The public [MS-Moirai project site](https://hassamiqbal.github.io/ms-moirai/) explains the research programme without exposing governed patient data.
+I use generative AI to create synthetic longitudinal multiple sclerosis cohorts (SIMS). I assess how well these cohorts reproduce patterns of relapse, disability and treatment across clinical visits. The [MS-MOIRAI project site](https://hassamiqbal.github.io/ms-moirai/) describes the methods and validation.
 
-### Crystal Ball 2.0
+### ANANKE-MS
 
-An active private analysis using the contemporary 2025 MSBase cohort to model relapse, confirmed disability worsening (CDW), confirmed disability improvement (CDI), and progression independent of relapse activity (PIRA) across nine DMT groups and 12-, 24- and 48-month horizons. The final V15 analysis is in preparation. The repository and detailed research portal remain private until manuscript and governance approval.
+I develop prognostic models to predict individual outcomes for people starting treatment across nine disease-modifying therapy (DMT) groups. Using the 2025 MSBase cohort, I study relapse, confirmed disability worsening (CDW), confirmed disability improvement (CDI) and progression independent of relapse activity (PIRA) at 12, 24 and 48 months.
+
+### LACHESIS-MS
+
+I use causal inference to estimate how the effect of choosing one DMT over another varies with a person’s clinical history. This work accounts for factors that influence both treatment choice and subsequent outcomes.
 
 ## Research outputs featured on the website
 
 | Year | Research output | Type / venue |
 | --- | --- | --- |
-| 2026 | [Individualized treatment response in multiple sclerosis predicted with machine learning](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=InTnUEIAAAAJ&citation_for_view=InTnUEIAAAAJ:LPZeul_q3PIC) | Conference abstract · MSToronto2026 |
+| 2026 | [Individualized treatment response in multiple sclerosis predicted with machine learning](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=InTnUEIAAAAJ&citation_for_view=InTnUEIAAAAJ:LPZeul_q3PIC) | ANANKE-MS poster · Joint ACTRIMS–ECTRIMS Meeting · Toronto, Canada |
 | 2026 | [Human–Computer Interaction Patterns in E-Learning: Insights from Learning Behavior Mining for Performance Prediction](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=InTnUEIAAAAJ&citation_for_view=InTnUEIAAAAJ:5Ul4iDaHHb8C) | Journal article · IJIST |
 | 2026 | [The Role of Artificial Intelligence in the Automated Assessment of Progressive Neurological Disorders with Speech Signals: A Systematic Review](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=InTnUEIAAAAJ&citation_for_view=InTnUEIAAAAJ:tOudhMTPpwUC) | Systematic review · Diagnostics |
 | 2026 | [Artificial Neural Network Based Real-Time Hand Gesture-Recognition to Navigate Powered Wheelchair using Surface Electromyography Signals](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=InTnUEIAAAAJ&citation_for_view=InTnUEIAAAAJ:Y0pCki6q_DkC) | Submitted manuscript |
-| 2025 | [Machine Learning-Generated Longitudinal Synthetic International Data in Multiple Sclerosis](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=InTnUEIAAAAJ&citation_for_view=InTnUEIAAAAJ:geHnlv5EZngC) | Conference abstract · ECTRIMS |
+| 2025 | [Machine Learning-Generated Longitudinal Synthetic International Data in Multiple Sclerosis](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=InTnUEIAAAAJ&citation_for_view=InTnUEIAAAAJ:geHnlv5EZngC) | MS-MOIRAI poster · ECTRIMS · Barcelona, Spain |
 | 2025 | [Bayesian network to generate representative longitudinal data in multiple sclerosis](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=InTnUEIAAAAJ&citation_for_view=InTnUEIAAAAJ:KxtntwgDAa4C) | Journal article · Multiple Sclerosis Journal |
 | 2024 | [Electric powered wheelchair control using user-independent classification methods based on surface electromyography signals](https://doi.org/10.1007/s11517-023-02921-z) | Journal article · Medical & Biological Engineering & Computing |
 | 2023 | [K-Nearest Neighbours and Ensemble Based Real-Time Hand Gesture Recognition for Powered Wheelchair](https://doi.org/10.1109/ICAMechS59878.2023.10272954) | Conference paper · ICAMechS |
@@ -54,9 +58,9 @@ An active private analysis using the contemporary 2025 MSBase cohort to model re
 
 ## Scholarly profile
 
-Google Scholar snapshot supplied on 31 August 2026:
+Google Scholar snapshot as of 20 December 2026:
 
-- Citations: **61**
+- Citations: **72**
 - h-index: **4**
 - i10-index: **3**
 
