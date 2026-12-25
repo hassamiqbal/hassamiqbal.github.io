@@ -35,3 +35,31 @@ a:focus-visible {
     transition: none;
   }
 }
+
+/* Align the research pathway card with the portrait on both edges. */
+.hero-visual .signal-card {
+  left: 48px;
+  right: 0;
+}
+
+@media (width <= 680px) {
+  .hero-visual .signal-card {
+    left: 22px;
+  }
+}
+
+@media (width <= 400px) {
+  .hero-visual .signal-card {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .hero-visual .research-path div {
+    padding-right: 5px;
+    padding-left: 5px;
+  }
+
+  .hero-visual .research-path div:first-child {
+    padding-left: 0;
+  }
+}
